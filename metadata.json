@@ -1,0 +1,6 @@
+{
+  "name": ".log Timeline",
+  "description": "A high-fidelity minimalist monochrome time management and activity tracking application with haptic and tactile feedback controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
